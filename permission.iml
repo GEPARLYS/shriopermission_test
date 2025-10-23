@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="FacetManager">
+    <facet type="JRebel" name="JRebel">
+      <configuration>
+        <option name="ideModuleStorage">
+          <map>
+            <entry key="com.zeroturnaround.jrebel.FormatVersion" value="7.0.0" />
+            <entry key="jrebelEnabled" value="false" />
+            <entry key="rebelXmlGenerationInvariantToken" value="PGFwcGxpY2F0aW9uIGdlbmVyYXRlZC1ieT0iaW50ZWxsaWoiPjxpZD5wZXJtaXNzaW9uPC9pZD48Y2xhc3NwYXRoPjxkaXIgbmFtZT0iRjovRG93bmxvYWQvSWRlYV9Xb3JrU3BhY2UvcGVybWlzc2lvbi90YXJnZXQvY2xhc3NlcyI+PC9kaXI+PC9jbGFzc3BhdGg+PHdlYj48bGluayB0YXJnZXQ9Ii8iPjxkaXIgbmFtZT0iRjovRG93bmxvYWQvSWRlYV9Xb3JrU3BhY2UvcGVybWlzc2lvbi9zcmMvbWFpbi93ZWJhcHAiPjwvZGlyPjwvbGluaz48L3dlYj48L2FwcGxpY2F0aW9uPg==" />
+          </map>
+        </option>
+        <option name="version" value="35" />
+      </configuration>
+    </facet>
+  </component>
+</module>
